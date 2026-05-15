@@ -1,0 +1,33 @@
+monitor:
+  poll_interval_seconds: 3
+  enable_keystroke_monitor: true
+  enable_storage_scan: true
+  watch_filesystem: false
+  auto_disable_suspicious: false
+  quarantine_mode: false
+  keystroke_burst_window_seconds: 2
+  keystroke_burst_threshold: 20
+
+alerts:
+  desktop_notifications: true
+  sound_alerts: true
+  webhook_url: ""
+  email:
+    enabled: false
+    smtp_host: ""
+    smtp_port: 587
+    username: ""
+    password: ""
+    from: ""
+    to: ""
+    use_tls: true
+
+paths:
+  whitelist: whitelist.json
+  database: database/logs.db
+  reports_dir: reports
+
+security:
+  kill_switch_hotkey: "ctrl+shift+pause"
+  allow_soft_disable: false
+

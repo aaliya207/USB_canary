@@ -1,0 +1,12 @@
+{
+  "trusted_devices": [
+    {
+      "label": "Example trusted keyboard",
+      "fingerprint": "",
+      "vendor_id": "0x0000",
+      "product_id": "0x0000",
+      "serial_number": ""
+    }
+  ]
+}
+

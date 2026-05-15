@@ -1,0 +1,9 @@
+psutil
+pyusb
+watchdog
+pynput
+plyer
+flask
+pyyaml
+jinja2
+reportlab
